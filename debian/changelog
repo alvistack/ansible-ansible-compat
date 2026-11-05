@@ -1,0 +1,5 @@
+python-ansible-compat (100:26.11.0-1) UNRELEASED; urgency=medium
+
+  * https://github.com/ansible/ansible-compat/releases/tag/v26.11.0
+
+ -- Wong Hoi Sing Edison <hswong3i@pantarei-design.com>  Thu, 05 Nov 2026 17:21:37 +0800
